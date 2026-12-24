@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "L": "#minecraft:logs",
+    "C": "minecraft:campfire",
+    "I": "minecraft:iron_ingot",
+    "B": "minecraft:stone_bricks"
+  },
+  "pattern": [
+    "LCL",
+    "IBI",
+    "BBB"
+  ],
+  "result": {
+    "id": "solsticevigil:solstice_hearth"
+  }
+}

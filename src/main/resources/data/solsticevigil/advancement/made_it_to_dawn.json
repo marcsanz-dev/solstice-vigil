@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "solsticevigil:dawncoal"
+    },
+    "title": {
+      "translate": "advancements.solsticevigil.made_it_to_dawn.title"
+    },
+    "description": {
+      "translate": "advancements.solsticevigil.made_it_to_dawn.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "solsticevigil:first_kindling"
+}

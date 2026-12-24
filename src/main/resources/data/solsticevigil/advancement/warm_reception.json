@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "solsticevigil:frostheart"
+    },
+    "title": {
+      "translate": "advancements.solsticevigil.warm_reception.title"
+    },
+    "description": {
+      "translate": "advancements.solsticevigil.warm_reception.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "solsticevigil:made_it_to_dawn"
+}

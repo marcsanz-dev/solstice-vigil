@@ -1,0 +1,36 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+version = project.mod_version
+group = project.mod_group_id
+
+base { archivesName = project.archives_base_name }
+
+neoForge {
+    version = project.neo_version
+    mods { "${project.mod_id}" { sourceSet(sourceSets.main) } }
+    runs {
+        client { client() }
+        // Abre directamente run/saves/campamento, u otro con -Pmundo=carpeta
+        prueba { client(); programArguments.addAll('--quickPlaySingleplayer', project.findProperty('mundo') ?: 'campamento') }
+        server { server(); programArgument '--nogui' }
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = file('run-gametest')
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+    }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+processResources {
+    def props = [mod_version: project.mod_version]
+    inputs.properties props
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
+}

@@ -1,0 +1,127 @@
+{
+  "vigil.phase": {
+    "subtitle": "subtitles.solsticevigil.vigil.phase",
+    "sounds": [
+      "solsticevigil:vigil/phase"
+    ]
+  },
+  "vigil.warning": {
+    "subtitle": "subtitles.solsticevigil.vigil.warning",
+    "sounds": [
+      "solsticevigil:vigil/warning"
+    ]
+  },
+  "vigil.victory": {
+    "subtitle": "subtitles.solsticevigil.vigil.victory",
+    "sounds": [
+      "solsticevigil:vigil/victory"
+    ]
+  },
+  "vigil.defeat": {
+    "subtitle": "subtitles.solsticevigil.vigil.defeat",
+    "sounds": [
+      "solsticevigil:vigil/defeat"
+    ]
+  },
+  "ember.take": {
+    "subtitle": "subtitles.solsticevigil.ember.take",
+    "sounds": [
+      "solsticevigil:ember/take1",
+      "solsticevigil:ember/take2",
+      "solsticevigil:ember/take3"
+    ]
+  },
+  "ember.give": {
+    "subtitle": "subtitles.solsticevigil.ember.give",
+    "sounds": [
+      "solsticevigil:ember/give1",
+      "solsticevigil:ember/give2",
+      "solsticevigil:ember/give3"
+    ]
+  },
+  "ember.dying": {
+    "subtitle": "subtitles.solsticevigil.ember.dying",
+    "sounds": [
+      "solsticevigil:ember/dying"
+    ]
+  },
+  "brazier.out": {
+    "subtitle": "subtitles.solsticevigil.brazier.out",
+    "sounds": [
+      "solsticevigil:brazier/out"
+    ]
+  },
+  "wicksnuffer.inhale": {
+    "subtitle": "subtitles.solsticevigil.wicksnuffer.inhale",
+    "sounds": [
+      "solsticevigil:wicksnuffer/inhale"
+    ]
+  },
+  "wicksnuffer.blow": {
+    "subtitle": "subtitles.solsticevigil.wicksnuffer.blow",
+    "sounds": [
+      "solsticevigil:wicksnuffer/blow"
+    ]
+  },
+  "wicksnuffer.hurt": {
+    "subtitle": "subtitles.solsticevigil.wicksnuffer.hurt",
+    "sounds": [
+      "solsticevigil:wicksnuffer/hurt1",
+      "solsticevigil:wicksnuffer/hurt2"
+    ]
+  },
+  "vigil.wind": {
+    "subtitle": "subtitles.solsticevigil.vigil.wind",
+    "sounds": [
+      "solsticevigil:vigil/wind"
+    ]
+  },
+  "cinderthief.screech": {
+    "subtitle": "subtitles.solsticevigil.cinderthief.screech",
+    "sounds": [
+      "solsticevigil:cinderthief/screech"
+    ]
+  },
+  "cinderthief.laugh": {
+    "subtitle": "subtitles.solsticevigil.cinderthief.laugh",
+    "sounds": [
+      "solsticevigil:cinderthief/laugh"
+    ]
+  },
+  "ice.seal": {
+    "subtitle": "subtitles.solsticevigil.ice.seal",
+    "sounds": [
+      "solsticevigil:ice/seal"
+    ]
+  },
+  "ice.break": {
+    "subtitle": "subtitles.solsticevigil.ice.break",
+    "sounds": [
+      "solsticevigil:ice/break"
+    ]
+  },
+  "rime.arrive": {
+    "subtitle": "subtitles.solsticevigil.rime.arrive",
+    "sounds": [
+      "solsticevigil:rime/arrive"
+    ]
+  },
+  "rime.exhale": {
+    "subtitle": "subtitles.solsticevigil.rime.exhale",
+    "sounds": [
+      "solsticevigil:rime/exhale"
+    ]
+  },
+  "rime.ember": {
+    "subtitle": "subtitles.solsticevigil.rime.ember",
+    "sounds": [
+      "solsticevigil:rime/ember"
+    ]
+  },
+  "rime.melt": {
+    "subtitle": "subtitles.solsticevigil.rime.melt",
+    "sounds": [
+      "solsticevigil:rime/melt"
+    ]
+  }
+}

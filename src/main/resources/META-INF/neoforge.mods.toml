@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="solsticevigil"
+version="${mod_version}"
+displayName="Solstice Vigil"
+authors="marcsanz"
+description='''
+Light the Solstice Hearth and keep the fire alive until dawn. The creatures of the longest night are not after you: they are after the flames.
+
+NEW WORLDS: the camp comes preselected. For a normal Minecraft world, open the World tab when creating it and set World Type to Default. To always start with normal worlds, turn off camp_by_default in this mod's settings.
+'''
+
+[[dependencies.solsticevigil]]
+modId="neoforge"
+type="required"
+versionRange="[26.4.1-beta,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.solsticevigil]]
+modId="minecraft"
+type="required"
+versionRange="[26.4,26.5)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "W": "solsticevigil:everwick",
+    "S": "solsticevigil:stolen_spark",
+    "G": "solsticevigil:glacier_shard",
+    "F": "solsticevigil:frostheart",
+    "D": "solsticevigil:dawncoal"
+  },
+  "pattern": [
+    "WDS",
+    "D D",
+    "GDF"
+  ],
+  "result": {
+    "id": "solsticevigil:frostheart_trophy"
+  }
+}

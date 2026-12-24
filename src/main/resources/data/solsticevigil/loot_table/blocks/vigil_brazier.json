@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "solsticevigil:vigil_brazier"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "solsticevigil:blocks/vigil_brazier"
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "fire=off": {
+      "model": "solsticevigil:block/solstice_hearth_off"
+    },
+    "fire=lit": {
+      "model": "solsticevigil:block/solstice_hearth_lit"
+    },
+    "fire=dying": {
+      "model": "solsticevigil:block/solstice_hearth_dying"
+    },
+    "fire=victorious": {
+      "model": "solsticevigil:block/solstice_hearth_victorious"
+    }
+  }
+}

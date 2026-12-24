@@ -1,0 +1,52 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "heat": "0"
+      },
+      "apply": {
+        "model": "solsticevigil:block/vigil_brazier_0"
+      }
+    },
+    {
+      "when": {
+        "heat": "1"
+      },
+      "apply": {
+        "model": "solsticevigil:block/vigil_brazier_1"
+      }
+    },
+    {
+      "when": {
+        "heat": "2"
+      },
+      "apply": {
+        "model": "solsticevigil:block/vigil_brazier_2"
+      }
+    },
+    {
+      "when": {
+        "heat": "3"
+      },
+      "apply": {
+        "model": "solsticevigil:block/vigil_brazier_3"
+      }
+    },
+    {
+      "when": {
+        "heat": "4"
+      },
+      "apply": {
+        "model": "solsticevigil:block/vigil_brazier_4"
+      }
+    },
+    {
+      "when": {
+        "sealed": "true"
+      },
+      "apply": {
+        "model": "solsticevigil:block/vigil_brazier_ice"
+      }
+    }
+  ]
+}

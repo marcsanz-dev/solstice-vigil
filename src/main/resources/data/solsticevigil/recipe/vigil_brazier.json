@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "C": "#minecraft:coals",
+    "B": "minecraft:stone_bricks"
+  },
+  "pattern": [
+    "ICI",
+    " I ",
+    "B B"
+  ],
+  "result": {
+    "id": "solsticevigil:vigil_brazier",
+    "count": 2
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "solsticevigil:solstice_hearth"
+    },
+    "title": {
+      "translate": "advancements.solsticevigil.root.title"
+    },
+    "description": {
+      "translate": "advancements.solsticevigil.root.description"
+    },
+    "frame": "task",
+    "background": "minecraft:block/packed_ice",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "solsticevigil:solstice_hearth"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

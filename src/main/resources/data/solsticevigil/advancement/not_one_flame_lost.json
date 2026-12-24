@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "solsticevigil:vigil_brazier"
+    },
+    "title": {
+      "translate": "advancements.solsticevigil.not_one_flame_lost.title"
+    },
+    "description": {
+      "translate": "advancements.solsticevigil.not_one_flame_lost.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "solsticevigil:made_it_to_dawn"
+}

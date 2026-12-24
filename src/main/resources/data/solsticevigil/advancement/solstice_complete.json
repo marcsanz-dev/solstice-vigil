@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "solsticevigil:frostheart_trophy"
+    },
+    "title": {
+      "translate": "advancements.solsticevigil.solstice_complete.title"
+    },
+    "description": {
+      "translate": "advancements.solsticevigil.solstice_complete.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "solsticevigil:warm_reception"
+}

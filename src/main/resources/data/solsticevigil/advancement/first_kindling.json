@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "solsticevigil:living_ember"
+    },
+    "title": {
+      "translate": "advancements.solsticevigil.first_kindling.title"
+    },
+    "description": {
+      "translate": "advancements.solsticevigil.first_kindling.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "parent": "solsticevigil:root"
+}
