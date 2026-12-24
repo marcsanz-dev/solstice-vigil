@@ -7,6 +7,8 @@ modId="solsticevigil"
 version="${mod_version}"
 displayName="Solstice Vigil"
 authors="marcsanz"
+iconFile="solsticevigil_icon.png"
+bannerFile="solsticevigil_banner.png"
 description='''
 Light the Solstice Hearth and keep the fire alive until dawn. The creatures of the longest night are not after you: they are after the flames.
 
